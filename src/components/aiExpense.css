@@ -1,0 +1,31 @@
+.aiInfo{
+    width: 350px;
+    margin: 20px auto;
+    padding: 1rem 1.5rem;
+
+    background-color: white;
+    border: 1px solid rgb(220,220,220);
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+    transition: transform 0.2s ease;
+}
+
+.aiInfo:hover{
+    transform: translateY(-3px);
+}
+
+.aiInfo h3{
+    margin: 0;
+    color: rgb(50,50,50);
+}
+
+.aiInfo p{
+    margin: 0;
+    color: rgb(100,100,100);
+}
